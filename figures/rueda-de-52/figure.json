@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "rueda-de-52",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/334",
+  "minHeightPx": 610,
+  "maxPayloadKb": 112,
+  "parameters": {
+    "sign": {
+      "type": "enum",
+      "values": [
+        "tochtli",
+        "acatl",
+        "tecpatl",
+        "calli"
+      ],
+      "default": "tochtli"
+    },
+    "number": {
+      "type": "number",
+      "min": 1,
+      "max": 13,
+      "default": 1,
+      "step": 1
+    },
+    "start": {
+      "type": "enum",
+      "values": [
+        "tochtli",
+        "acatl",
+        "tecpatl",
+        "calli"
+      ],
+      "default": "tochtli"
+    }
+  },
+  "plates": [
+    {
+      "id": "uno-tochtli",
+      "label": {
+        "en": "The cycle of the Mexicans begins with 1 Tochtli. The thirteen years of that sign are filled: four in the first trecena and three in each of the others.",
+        "es-MX": "El ciclo de los mexicanos empieza en 1 Tochtli. Los trece años de ese símbolo están llenos: cuatro en la primera trecena y tres en cada una de las otras."
+      },
+      "params": {},
+      "file": "plates/uno-tochtli.svg",
+      "format": "svg"
+    },
+    {
+      "id": "uno-acatl",
+      "label": {
+        "en": "1 Acatl, the year when the Spaniards came: the fourteenth of the cycle, first of the second trecena.",
+        "es-MX": "1 Acatl, el año en que entraron los españoles: el catorce del ciclo, primero de la segunda trecena."
+      },
+      "params": {
+        "sign": "acatl"
+      },
+      "file": "plates/uno-acatl.svg",
+      "format": "svg"
+    },
+    {
+      "id": "dos-acatl",
+      "label": {
+        "en": "2 Acatl, the year when the Mexicans tied their cycle: the second.",
+        "es-MX": "2 Acatl, el año en que los mexicanos ataban su ciclo: el segundo."
+      },
+      "params": {
+        "sign": "acatl",
+        "number": 2
+      },
+      "file": "plates/dos-acatl.svg",
+      "format": "svg"
+    },
+    {
+      "id": "desde-tecpatl",
+      "label": {
+        "en": "The same ring counted from 1 Tecpatl, as the Toltecs did.",
+        "es-MX": "La misma rueda contada desde 1 Tecpatl, como los tultecos."
+      },
+      "params": {
+        "sign": "tecpatl",
+        "start": "tecpatl"
+      },
+      "file": "plates/desde-tecpatl.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A ring of 52 years that begins at the top and runs to the left, as the author says it was painted. Each year carries a number, from 1 to 13, and one of four marks: a circle for Tochtli, a bar for Acatl, a lozenge for Tecpatl and a square for Calli. A gap parts the four trecenas. A number and a sign point to one year only; the other twelve of the same sign are shown filled.",
+      "es-MX": "Un anillo de 52 años que empieza arriba y corre hacia la izquierda, como el autor dice que se pintaba. Cada año lleva un número, de 1 a 13, y una de cuatro marcas: un círculo para Tochtli, una barra para Acatl, un rombo para Tecpatl y un cuadro para Calli. Un hueco separa las cuatro trecenas. Con un número y un símbolo queda señalado un solo año; los otros doce del mismo símbolo se ven llenos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

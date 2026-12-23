@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cuenta-de-veinte",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/208",
+  "minHeightPx": 530,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "bags": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 0,
+      "step": 1
+    },
+    "feathers": {
+      "type": "number",
+      "min": 0,
+      "max": 19,
+      "default": 4,
+      "step": 1
+    },
+    "flags": {
+      "type": "number",
+      "min": 0,
+      "max": 19,
+      "default": 9,
+      "step": 1
+    },
+    "dots": {
+      "type": "number",
+      "min": 0,
+      "max": 19,
+      "default": 12,
+      "step": 1
+    },
+    "quarters": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "mil-setecientos-noventa-y-dos",
+      "label": {
+        "en": "1792, the year when this book was printed: four feathers, nine flags and twelve dots.",
+        "es-MX": "1792, el año en que se imprimió este libro: cuatro plumas, nueve banderas y doce puntos."
+      },
+      "params": {},
+      "file": "plates/mil-setecientos-noventa-y-dos.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ocho-mil",
+      "label": {
+        "en": "8000: one bag, the number of cacao beans that some towns paid.",
+        "es-MX": "8000: una bolsa, el número de cacaos que pagaban algunos pueblos."
+      },
+      "params": {
+        "bags": 1,
+        "feathers": 0,
+        "flags": 0,
+        "dots": 0
+      },
+      "file": "plates/ocho-mil.svg",
+      "format": "svg"
+    },
+    {
+      "id": "quince",
+      "label": {
+        "en": "35: a whole flag, and another with three quarters coloured.",
+        "es-MX": "35: una bandera entera y otra con tres cuartos pintados."
+      },
+      "params": {
+        "feathers": 0,
+        "flags": 1,
+        "dots": 15,
+        "quarters": true
+      },
+      "file": "plates/quince.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A number written in four rows: bags of 8000, feathers of 400, flags of 20 and dots of one, gathered by fives. The flags are parted in four quarters; a flag with three quarters coloured is worth 15, and with two it is worth 10. They are plain signs drawn from the words of the author, not copied from a painting.",
+      "es-MX": "Un número escrito en cuatro renglones: bolsas de 8000, plumas de 400, banderas de 20 y puntos de uno, agrupados de cinco en cinco. Las banderas se dividen en cuatro cuartos; una bandera con tres cuartos pintados vale 15 y con dos vale 10. Son signos sencillos dibujados a partir de las palabras del autor, no copiados de una pintura."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

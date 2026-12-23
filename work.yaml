@@ -1,0 +1,12 @@
+slug: dos-piedras
+title: Las dos piedras
+subtitle: Cómo contaban el tiempo los mexicanos, según la Descripción histórica y cronológica de 1792
+primaryLocale: es-MX
+locales: [es-MX]
+contributors:
+  - { name: Antonio de León y Gama, role: author }
+contents:
+  - dp-900
+  - dp-001
+  - dp-002
+  - dp-100

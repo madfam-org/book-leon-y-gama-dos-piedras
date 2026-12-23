@@ -1,0 +1,49 @@
+[
+  {
+    "id": "leon-1792",
+    "type": "book",
+    "title": "Descripción histórica y cronológica de las dos piedras que con ocasion del nuevo empedrado que se está formando en la plaza principal de México, se hallaron en ella el año de 1790",
+    "author": [
+      {
+        "family": "León y Gama",
+        "given": "Antonio de"
+      }
+    ],
+    "publisher": "Imprenta de Don Felipe de Zúñiga y Ontiveros",
+    "publisher-place": "México",
+    "issued": {
+      "date-parts": [
+        [
+          1792
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ia-leon",
+    "type": "webpage",
+    "title": "Descripción histórica y cronológica de las dos piedras (imágenes del ejemplar de la John Carter Brown Library)",
+    "publisher": "Internet Archive",
+    "URL": "https://archive.org/details/descripcionhistr00leny"
+  },
+  {
+    "id": "caso-1967",
+    "type": "book",
+    "title": "Los calendarios prehispánicos",
+    "author": [
+      {
+        "family": "Caso",
+        "given": "Alfonso"
+      }
+    ],
+    "publisher": "Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas",
+    "publisher-place": "México",
+    "issued": {
+      "date-parts": [
+        [
+          1967
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "correccion-del-ciclo",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "360/240",
+  "minHeightPx": 470,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "years": {
+      "type": "number",
+      "min": 0,
+      "max": 104,
+      "default": 104,
+      "step": 1
+    },
+    "way": {
+      "type": "enum",
+      "values": [
+        "none",
+        "leap",
+        "cycle"
+      ],
+      "default": "cycle"
+    }
+  },
+  "plates": [
+    {
+      "id": "dos-ciclos",
+      "label": {
+        "en": "The mending that the author proposes: twelve and a half days at the end of each cycle of 52 years. The dotted line is the year left alone.",
+        "es-MX": "La corrección que propone el autor: doce días y medio al fin de cada ciclo de 52 años. La línea punteada es el año sin corregir."
+      },
+      "params": {},
+      "file": "plates/dos-ciclos.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sin-corregir",
+      "label": {
+        "en": "With nothing added, in 104 years the new year comes 25 days early.",
+        "es-MX": "Sin corrección, en 104 años el año nuevo se adelanta 25 días."
+      },
+      "params": {
+        "way": "none"
+      },
+      "file": "plates/sin-corregir.svg",
+      "format": "svg"
+    },
+    {
+      "id": "cada-cuatro",
+      "label": {
+        "en": "With a day every four years, as in a leap year, the new year comes late in the end.",
+        "es-MX": "Con un día cada cuatro años, el modo del bisiesto, el año nuevo acaba por llegar tarde."
+      },
+      "params": {
+        "way": "leap"
+      },
+      "file": "plates/cada-cuatro.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "From left to right 104 years go by; upwards are the days by which the new year comes before that of the sun. With nothing added the line climbs to 25 days. With twelve and a half days added every 52 years it climbs and falls twice, and at the end 4 hours, 38 minutes and 40 seconds are left. With a day every four years the line stays close to zero, and at the end the new year comes 19 hours late.",
+      "es-MX": "De izquierda a derecha pasan 104 años; hacia arriba se cuentan los días que el año nuevo se adelanta al del Sol. Sin corrección la línea sube hasta 25 días. Con doce días y medio añadidos cada 52 años sube y cae dos veces, y al final quedan 4 horas, 38 minutos y 40 segundos. Con un día cada cuatro años la línea se queda junto al cero, y al final el año nuevo llega 19 horas tarde."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
